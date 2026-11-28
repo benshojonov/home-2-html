@@ -9,8 +9,9 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px;
+    padding: 20px 0px;
 }
+
 .centure{
     display: flex;
     gap: 30px;
@@ -32,19 +33,111 @@ header{
     border: none;
     color: white;
     background-color: #8BAC3E;
-    padding: 15px;
+    padding: 13px;
     border-radius: 100px;
 }
-
-
-
+.section1{
+    margin: auto;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* margin-top: 50px; */
+}
+.left h2{
+    color: #8BAC3E;
+    font-size: 64px;
+}
+.te{
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 24px;
+    margin-top: 32px;
+}
+.button3{
+    background-color: #F2F2F2;
+    color: #333333;
+    padding: 13px;
+    border: none;
+    border-radius: 100px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    padding: 15px;
+    background-color: #e0dedec9;
+    border-radius: 17px;
+   width: 300px;
+   position: absolute;
+   top: 400px;
+   right: 300px;
+}
+.right1{
+    position: relative;
+}
+.text p{
+color: #757575;
+    font-size: 18px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+.ht{
+    background-color: #e0dede;
+    padding: 50px;
+    border-radius: 50%;
+}
+.h2{
+    display: none;
+}
+.te1{
+    display: none;
+}
 
 
 @media(max-width: 500px){
     .centure{
         display: none;
     }
+    header{
+        padding: 10px 20px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+    }
     .button1{
         display: none;
     }
+    .section1{
+        flex-direction: column-reverse;
+        padding: 0px 20px;
+        gap: 50px;
+    }
+    .ht{
+        width: 50%;
+        padding: 27px;
+        margin-top: 50px;
+    }
+   .left h2{
+     display: none;
+   }
+   .h2{
+    display: block;
+    color: #8BAC3E;
+    font-size: 45px;
+   }
+   .text{
+    top: 310px;
+    right: 10px;
+   }
+   .te{
+    display: none;
+   }
+   .te1{
+    display: block;
+   color: #757575;
+    font-size: 17px;
+    margin-bottom: 24px;
+    margin-top: 32px;
+   }
+   
 }
