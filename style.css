@@ -94,8 +94,8 @@ color: #757575;
     display: none;
 }
 .section2{
-    margin: auto;
     max-width: 1200px;
+    margin: auto;
 }
 .section2 h2{
 font-size: 36px;
@@ -109,6 +109,13 @@ margin-top: 20px;
 }
 span{
     color:#8BAC3E;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 20px;
+    
 }
 .inbox1{
     background-color: #F0FEEB;
@@ -182,12 +189,7 @@ span{
 }
 
 
-.box{
-    display: flex;
-    gap: 12px;
-    margin-top: 30px;
-    
-}
+
 .butn{
     display: flex;
     gap: 25px;
@@ -214,13 +216,12 @@ span{
     width:fit-content;
     background-color: #E6F3F5;
     border-radius: 17px;
-    padding: 30px;
-    padding-left: 25px;
-    padding-right: 80px;
+    width: 250px;
+    padding: 30px 20px;
     display: flex;
     align-items:start;
     flex-direction: column;
-    gap: 15px;
+    gap: 20px;
 }
 .block1 h3{
     font-size: 26px;
@@ -265,15 +266,58 @@ span{
 .rang8{
     background-color: #EAEEFA;
 }
-
-
-
-
-
-
-
-
-
+.section4{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 80px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+}
+.ct{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.right2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+input{
+    width: 250px;
+    height: 40px;
+     border: none;
+    border-radius: 8px;
+    border: 1px solid black;
+    padding-left: 10px;
+}
+.inp{
+    display: flex;
+    align-items: center;
+   position: relative;
+}
+.bt{
+    background-color: #8BAC3E;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 0 8px 8px 0;
+    position: absolute;
+    right: -1px;
+    bottom: 1px;
+}
+.p{
+    text-align: center;
+    margin-top: 30px;
+}
+.menu{
+    display: none;
+}
 
 
 
@@ -342,6 +386,21 @@ span{
      padding: 0px 20px;
    }
    .block1{
-    padding-right: 175px;
+    width: 90%;
    }
+   .section4, .p{
+    display: none;
+   }
+   .menu{
+    display: block;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 80px;
+    padding: 0 30px;
+   }
+   .inbox1,.inbox2,.inbox3,.inbox4,.inbox5,.inbox6{
+    width: 100%;
+   }
+   
 }
