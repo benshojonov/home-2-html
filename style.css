@@ -102,6 +102,11 @@ font-size: 36px;
 color: #333333;
 margin-top: 20px;
 }
+.section3 h2{
+font-size: 36px;
+color: #333333;
+margin-top: 20px;
+}
 span{
     color:#8BAC3E;
 }
@@ -201,8 +206,50 @@ span{
     gap: 10px;
    
 }
-
-
+.section3{
+    margin: auto;
+    max-width: 1200px;
+}
+.block1{
+    width:fit-content;
+    background-color: #E6F3F5;
+    border-radius: 17px;
+    padding: 30px;
+    padding-left: 25px;
+    padding-right: 80px;
+    display: flex;
+    align-items:start;
+    flex-direction: column;
+    gap: 15px;
+}
+.block1 h3{
+    font-size: 26px;
+}
+.block1 p{
+    color: #8BAC3E;
+    font-size: 18px;
+}
+.row1{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.row2{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.butt{
+    color: white;
+    background-color: #8BAC3E;
+    padding: 15px;
+    border: none;
+    border-radius: 100px;
+}
+.pol{
+    text-align: center;
+    margin-top: 50px;
+}
 
 
 
@@ -271,10 +318,5 @@ span{
     margin-bottom: 24px;
     margin-top: 32px;
    }
-   .inbox1,.inbox2,.inbox3,.inbox4,.inbox5{
-    
-    width: 100%;
-    
-   }
-    
+   
 }
