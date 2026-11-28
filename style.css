@@ -399,8 +399,8 @@ input{
     margin-top: 80px;
     padding: 0 30px;
    }
-   .inbox1,.inbox2,.inbox3,.inbox4,.inbox5,.inbox6{
-    width: 100%;
+   .inbox3, .inbox4, .inbox5, .inbox6{
+    display: none;
    }
-   
+  
 }
