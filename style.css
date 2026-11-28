@@ -250,8 +250,21 @@ span{
     text-align: center;
     margin-top: 50px;
 }
-
-
+.rang4{
+    background-color: #F9EEF3;
+}
+.rang5{
+    background-color: #F0FEEB;
+}
+.rang6{
+    background-color: #F3F7D9;
+}
+.rang7{
+    background-color: #F3F7D9;
+}
+.rang8{
+    background-color: #EAEEFA;
+}
 
 
 
@@ -318,5 +331,17 @@ span{
     margin-bottom: 24px;
     margin-top: 32px;
    }
-   
+   .row1{
+    flex-direction: column;
+    gap: 20px;
+   }
+   .row2{
+    display: none;
+   }
+   .section3{
+     padding: 0px 20px;
+   }
+   .block1{
+    padding-right: 175px;
+   }
 }
