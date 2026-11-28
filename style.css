@@ -93,6 +93,138 @@ color: #757575;
 .te1{
     display: none;
 }
+.section2{
+    margin: auto;
+    max-width: 1200px;
+}
+.section2 h2{
+font-size: 36px;
+color: #333333;
+margin-top: 20px;
+}
+span{
+    color:#8BAC3E;
+}
+.inbox1{
+    background-color: #F0FEEB;
+    padding: 30px 0px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.inbox1 p{
+    font-size: 16px;
+}
+.inbox2{
+    background-color: #E4F2F4;
+    padding: 30px 0px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.inbox2 p{
+    font-size: 16px;
+}
+.inbox3{
+    background-color: #EAEEFA;
+    padding: 30px 0px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.inbox3 p{
+    font-size: 16px;
+}
+.inbox4{
+    background-color: #F9EEF3;
+    padding: 30px 0px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.inbox4 p{
+    font-size: 16px;
+}
+.inbox5{
+    background-color: #F3F7D9;
+    padding: 30px 0px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.inbox5 p{
+    font-size: 16px;
+}
+.inbox6{
+    background-color: #F0FEEB;
+    width: 175px;
+    border-radius: 8px;
+}
+
+
+.box{
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    
+}
+.butn{
+    display: flex;
+    gap: 25px;
+    justify-content: end;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.but1{
+    color: white;
+    background-color: #8BAC3E;
+    padding: 10px 15px;
+    border-radius: 100px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 @media(max-width: 500px){
@@ -139,5 +271,10 @@ color: #757575;
     margin-bottom: 24px;
     margin-top: 32px;
    }
-   
+   .inbox1,.inbox2,.inbox3,.inbox4,.inbox5{
+    
+    width: 100%;
+    
+   }
+    
 }
